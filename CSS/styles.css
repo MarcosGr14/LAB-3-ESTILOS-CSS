@@ -1,0 +1,309 @@
+/*Configuracion de pagina*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/*Banner de la pagina con el logo*/
+.Banner {
+    width: 100%;
+    background: linear-gradient(to right, #0066ff, #befdff);
+    padding: 25px 70px;
+    border-bottom: 3px solid #ffffff;
+    display: flex;              
+    justify-content: center;    
+    align-items: center; 
+}
+
+.Banner img {
+    height: 120px;    
+    width: auto;     
+    display: flex;
+}
+
+/*Menu con el vinculo a los demas html y regresar*/
+.menu{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a{
+    padding: 12px 20px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.menu a:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/*Pie de pagina*/
+.foot {
+    background-color: #aaaaaa;
+    padding: 15px 10px;
+    margin-top: 40px;
+}
+
+.foot-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;  
+    gap: 8px;
+    align-items: flex-start; 
+}
+
+.foot-lista a {
+    color: #ffffff;            
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;         
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s;
+}
+
+.foot-lista a:hover {
+    color: #cccccc;          
+}
+
+/*Pagina de Inicio*/
+/*Noticias Titulo, parrafo e imagen*/
+.hero0 {
+    width: 100%;
+    height: 250px;
+    background-image: url('../Imagenes/nacional.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;       
+    padding: 30px 40px;
+    background-blend-mode: darken;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.Noticias{
+    display: flex;
+    justify-content: center;
+    align-items: stretch; 
+    gap:20px;
+    padding:15px;
+    background-color: azure;
+}
+.Noticia{
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.noticia-titulo{
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    border-left: 4px solid #e63946;
+    padding-left: 10px;
+}
+
+.noticia-texto{
+    font-family:'Source Serif 4', serif;
+    font-size: 13px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    min-height: 80px;
+}
+
+.Noticia img {
+    width: 100%;
+    height: 200px;         
+    object-fit: cover;      
+    border-radius: 6px;
+    margin-top: auto;
+}
+
+/*Pagina de deportes*/
+/*Banner seccion de deportes con imagen*/
+.hero {
+    width: 100%;
+    height: 250px;
+    background-image: url('../Imagenes/deporte.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;       
+    padding: 30px 40px;
+    background-blend-mode: darken;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.hero-titulo {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/*Videos*/
+.videos {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    justify-content: center;
+    background-color: azure;
+}
+
+.video-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.video-titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #1a1a1a;
+    border-left: 4px solid #e63946;
+    padding-left: 10px;
+}
+
+.video-texto {
+    font-family: 'Source Serif 4', serif;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.video-card video {
+    width: 100%;
+    border-radius: 6px;
+    margin-top: auto;
+}
+
+/*Pagina de Internacionales*/
+/*Banner internacionales*/
+.hero2 {
+    width: 100%;
+    height: 250px;
+    background-image: url('../Imagenes/mundo.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;       
+    padding: 30px 40px;
+    background-blend-mode: darken;
+    background-color: rgba(0,0,0,0.4);
+}
+
+/*Se repite para las noticias las clases Noticia, Noticia-titulo, Noticia-Texto utilizadas en la pagina de
+Inicio con las noticias Nacionales.*/
+/*Edicion de los enlaces a ir las noticias completa (a)*/
+.Noticia a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    text-align: center;
+}
+
+/*Efecto cuando se pasa en la noticia*/
+.Noticia a:hover {
+    text-decoration: underline;
+}
+
+/*Pagina de contactos*/
+/*Banner Contactos*/
+.hero3 {
+    width: 100%;
+    height: 250px;
+    background-image: url('../Imagenes/contacto.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;       
+    padding: 30px 40px;
+    background-blend-mode: darken;
+    background-color: rgba(0,0,0,0.4);
+}
+
+/*Contenedor de los participantes del laboratorio*/
+/* Página de Contacto */
+.Contactos {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 40px;
+    flex-wrap: wrap;
+    background-color: azure;
+}
+
+.Contacto {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    padding: 2rem 1.5rem;
+    width: 270px;
+    height: 320px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/*Efecto hover al pasar por encima*/
+.Contacto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/*Imagenes de contacto*/
+.Contacto img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/*Nombre del estudiante*/
+.Estudiante {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: #1a1a1a;
+    text-align: center;
+    margin: 0;
+}
+
+/*Informacion de contacto*/
+.contacto-texto {
+    font-family: 'Source Serif 4', serif;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    line-height: 1.6;
+    margin: 0;
+}
